@@ -1,0 +1,17 @@
+COMO GERAR O .EXE (sem precisar instalar Python no seu PC)
+==========================================================
+OPCAO A - GitHub (grátis, nada instalado):
+ 1. Crie uma conta em github.com e um repositório novo (pode ser privado).
+ 2. Envie TODO o conteúdo desta pasta (incluindo a pasta oculta .github) -> "Add file > Upload files".
+ 3. Aba "Actions" > "Gerar EXE" > "Run workflow". Espere ~3 min.
+ 4. Abra a execução concluída e baixe o "FiveM-Highlight-Editor" em Artifacts.
+
+OPCAO B - Num PC Windows com Python (só para construir): rode build_exe.bat.
+
+RESULTADO: uma pasta com HighlightEditor.exe + ffmpeg.exe + ffprobe.exe.
+Mantenha os 3 juntos. Dê dois cliques no HighlightEditor.exe. Não precisa de Python.
+(O Windows pode mostrar o aviso do SmartScreen: "Mais informações > Executar assim mesmo".)
+
+USO: escolha a música, adicione os clipes (ordem da lista = ordem no vídeo), clique em
+"Detectar kills", confira/ajuste (duplo clique), e Renderizar.
+Saída: 1080p, 60 fps, H.264 CBR ~84 Mbps (sempre >= 80 Mbps), começa e termina em preto.
